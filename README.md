@@ -1,6 +1,6 @@
 # Aaron Chu
 
-I'm a student at UC Irvine and co-founder of Aullaire. I'm interested in stocks, prediction markets and automation. I'm learning Python, and I build my bigger projects with AI coding tools.
+I'm a student at UC Irvine and co-founder of Aullaire, interested in the intersection between Finance and Computer Science. I'm learning Python, and I build my bigger projects with AI coding tools.
 
 ## Projects
 
